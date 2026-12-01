@@ -1,5 +1,9 @@
 ## Unreleased
 
+## 1.5.4
+
+- Runes with traditions don't ask to select tradition (🐛 @CaliCat1)
+
 ## 1.5.3
 
 - **Updated**
