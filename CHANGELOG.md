@@ -1,5 +1,8 @@
 ## Unreleased
 
+- **Updated**
+  - Fixed bonus type of `Xinsala` ~~`circumstance`~~ -> `status` (🐛 @Supe)
+
 ## 1.5.4
 
 - Runes with traditions don't ask to select tradition (🐛 @CaliCat1)

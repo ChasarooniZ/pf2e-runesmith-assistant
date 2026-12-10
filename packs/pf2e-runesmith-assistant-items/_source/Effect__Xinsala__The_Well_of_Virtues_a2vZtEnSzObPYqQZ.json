@@ -16,7 +16,7 @@
 					"saving-throw"
 				],
 				"value": 1,
-				"type": "circumstance",
+				"type": "status",
 				"predicate": [
 					"magical"
 				]
