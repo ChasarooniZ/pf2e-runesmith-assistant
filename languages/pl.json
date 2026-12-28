@@ -1,0 +1,126 @@
+{
+  "I18N.LANGUAGE": "Polski",
+  "pf2e-runesmith-assistant": {
+    "keywords": {
+      "etch": "Wyryj",
+      "trace": "Nakreśl",
+      "invoke": "Przywołaj",
+      "dispel": "Rozprosz",
+      "select": "Wybierz"
+    },
+    "notifications": {
+      "dispelled-rune": "Rozproszono runę {rune}!",
+      "own-no-runes": "Nie masz żadnych run.",
+      "no-runes-applied": "Nie masz nałożonych run."
+    },
+    "ui": {
+      "header": "Zarządzanie runami",
+      "tooltip": {
+        "empty-rune-slot": "Puste miejsce na runę",
+        "highlight-affected-token": "Podświetl żeton objęty działaniem runy",
+        "hover": "Wskaż kursorem",
+        "no-rune-description": "Runa została usunięta z ekwipunku, więc nie wywołuje żadnego efektu."
+      },
+      "sections": {
+        "etched": "Wyryte runy",
+        "traced": "Nakreślone runy"
+      },
+      "quick-action": {
+        "invoke": {
+          "want-to-invoke": "Czy chcesz przywołać runę"
+        },
+        "dispel": "Czy chcesz rozproszyć (usunąć) runę",
+        "on-target": "na celu {target}"
+      },
+      "buttons": {
+        "invoke-menu": "Menu przywoływania",
+        "etch-trace-menu": "Menu rycia i kreślenia run",
+        "etch-menu": "Menu rycia run",
+        "diacritic-menu": "Menu znaków diakrytycznych"
+      },
+      "names-item": "{item} (właściciel: {name})"
+    },
+    "message": {
+      "invoke": {
+        "rune": "Przywołanie Run"
+      },
+      "apply": {
+        "etched": {
+          "rune": "Wyrycie runy"
+        },
+        "traced": {
+          "rune": "Nakreślenie Runy{distance}",
+          "ft": "{distance} stóp"
+        },
+        "onto-token": "na celu {tokenName}",
+        "onto-tokens-item": "na przedmiocie {item} (właściciel: {tokenName})"
+      },
+      "target": {
+        "an-object": "obiekt"
+      }
+    },
+    "dialog": {
+      "invoke": {
+        "title": "Przywołanie Run",
+        "failed-or-willing": "Czy cel wyraża zgodę lub nie zdał testu?",
+        "applied-to": "Nałożono na cel {target}"
+      },
+      "dispel": {
+        "title": "Rozproszenie runy"
+      },
+      "etch-trace": {
+        "title": "Lista run"
+      },
+      "empty-rune-slot-filler-name": "Puste",
+      "target-menu": {
+        "title": "Wybierz cele runy",
+        "sections": {
+          "type": "Rodzaj celu",
+          "object-name": "Nazwa obiektu",
+          "select-tokens": "Wybierz żetony",
+          "person-rune-location": "Położenie runy"
+        },
+        "buttons": {
+          "object": "Obiekt bez nadzoru",
+          "person": "Osoba",
+          "worn-item": "Na noszonym lub trzymanym przedmiocie",
+          "item-name": "Nazwa przedmiotu"
+        },
+        "misc": {
+          "x-tokens-selected": "Liczba wybranych żetonów: {tokenCount}"
+        },
+        "placeholder": {
+          "item-name": "Wpisz nazwę przedmiotu"
+        }
+      },
+      "tradition-menu": {
+        "title": "Wybierz tradycję magiczną tej runy"
+      }
+    },
+    "effect": {
+      "types": {
+        "traced": "Nakreślona",
+        "etched": "Wyryta",
+        "invoked": "Przywołana"
+      },
+      "names": {
+        "on-person": "[{etchOrTrace}] {name}",
+        "on-object": "[{etchOrTrace}] {name} na obiekcie {object}"
+      }
+    },
+    "traits": {
+      "rune": "Runa",
+      "diacritic": "Znak diakrytyczny",
+      "Runesmith": "Kowal Run",
+      "Description": {
+        "diacritic": "Znak diakrytyczny to szczególny rodzaj runy. Nakłada się go na inną runę, by zmienić lub wzmocnić jej działanie. Nie można go nałożyć samodzielnie ani bezpośrednio na stworzenie lub obiekt. Każdy efekt, który usuwa lub przywołuje runę podstawową, usuwa lub przywołuje również jej znak diakrytyczny. Runa może mieć tylko jeden taki znak.",
+        "rune": "Kowal Run nie rzuca zaklęć, ale za pomocą run może wywoływać rozmaite efekty magiczne. Runy można nakładać przez <strong>rycie</strong> lub <strong>kreślenie</strong>. Runy wyryte w trybie eksploracji pozostają na miejscu bezterminowo, a nakreślone znikają z końcem twojej następnej tury. Oba rodzaje run działają tak samo. Niektóre zdolności odnoszą się do nosicieli twoich run. Nosicielem jest każde stworzenie, które ma jedną z twoich run na ciele lub na dowolnym trzymanym elemencie wyposażenia."
+      }
+    },
+    "code": {
+      "invocation": "<strong>Przywołanie",
+      "spell": "Zaklęcie",
+      "effect": "Efekt"
+    }
+  }
+}
